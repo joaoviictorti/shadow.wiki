@@ -1,7 +1,7 @@
 # Windows Kernel Rootkit in Rust (shadow-rs) 🦀
 
 ```
-PS C:\Users\Administrator\teste> .\client.exe --help
+PS C:\Users\Administrator> .\client.exe --help
 Client Shadow
 
 Usage: client.exe <COMMAND>
