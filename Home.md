@@ -1,1 +1,1 @@
-Welcome to the shadow-rs wiki!
+# shadow-rs 🦀
