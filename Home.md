@@ -1,7 +1,7 @@
 # shadow-rs 🦀
 
 ```
-PS C:\Users\maldev\teste> .\client.exe --help
+PS C:\Users\Administrator\teste> .\client.exe --help
 Client Shadow
 
 Usage: client.exe <COMMAND>
