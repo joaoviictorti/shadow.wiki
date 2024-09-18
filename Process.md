@@ -4,7 +4,7 @@ Description:
 This command allows you to hide or reveal specific processes on the system.
 
 ```cmd
-client.exe process [hide | unhide]--pid <pid>
+shadow.exe process [hide | unhide]--pid <pid>
 ```
 
 * `hide`: Hide the specified process.
@@ -14,7 +14,7 @@ client.exe process [hide | unhide]--pid <pid>
 Example of use:
 
 ```cmd
-client.exe process hide --pid 1234
+shadow.exe process hide --pid 1234
 ```
 
 This command will hide the process with PID 1234.
