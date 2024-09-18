@@ -4,7 +4,7 @@ Description:
 This command allows you to hide or reveal specific processes on the system.
 
 ```cmd
-shadow.exe process [hide | unhide]--pid <pid>
+shadow.exe process [hide | unhide] --pid <pid>
 ```
 
 * `hide`: Hide the specified process.
