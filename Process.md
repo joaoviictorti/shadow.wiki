@@ -9,7 +9,7 @@ shadow.exe process [hide | unhide] --pid <pid>
 
 * `hide`: Hide the specified process.
 * `unhide`: Unhide the specified process.
-* `<pid>`: The ID of the process you want to hide or reveal.
+* `<pid>`: The PID of the process you want to hide or reveal.
 
 Example of use:
 
