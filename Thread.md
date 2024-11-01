@@ -1,5 +1,3 @@
-## Thread
-
 ## Hide / Unhide thread
 
 Description:
