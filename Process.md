@@ -1,5 +1,3 @@
-## Process
-
 ## Hide / Unhide Process
 
 Description:
