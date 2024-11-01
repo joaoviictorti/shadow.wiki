@@ -1,4 +1,4 @@
-# Windows Kernel Rootkit in Rust (shadow-rs) 🦀
+# shadow-rs 🦀
 
 ![Rust](https://img.shields.io/badge/made%20with-Rust-red)
 ![Platform](https://img.shields.io/badge/platform-windows-blueviolet)
@@ -6,6 +6,4 @@
 ![Stars](https://img.shields.io/github/stars/joaoviictorti/shadow-rs)
 ![License](https://img.shields.io/github/license/joaoviictorti/shadow-rs)
 
-## Overview
-
-This project, called shadow-rs, is designed to create a rootkit in the Windows kernel using the Rust language. The aim is to demonstrate advanced techniques for developing rootkits, taking advantage of the security and performance features of the Rust language.
+This document presents an overview of the shadow-rs project, describing its features, instructions for use and details of the development process. shadow-rs is designed to provide an advanced set of tools for manipulating processes, threads, drivers and much more in the Windows kernel.
