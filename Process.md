@@ -6,7 +6,7 @@ This command allows you to hide or reveal specific processes on the system.
 ```powershell
 shadow.exe process [hide | unhide] --pid <pid>
 ```
-
+Options:
 * `hide`: Hide the specified process.
 * `unhide`: Unhide the specified process.
 * `pid`: The PID of the process you want to hide or reveal.
@@ -28,7 +28,7 @@ This command allows you to raise the process to system.
 ```powershell
 shadow.exe process elevate --pid <pid>
 ```
-
+Options:
 * `elevate`: Elevate the process.
 * `pid`: The PID of the process you want to escalate to system.
 
@@ -48,7 +48,7 @@ This command allows you to protect / unprotect a process using Process Protectio
 ```powershell
 shadow.exe process signature --pt <protection> --sg <signature> --pid <pid>
 ```
-
+Options:
 * `signature`: Signature the process.
 * `pt`: The protection type.
     * Possible values:
@@ -87,7 +87,7 @@ This command allows you to add or remove process protection.
 ```powershell
 shadow.exe process protection --pid <pid> [--add | --remove]
 ```
-
+Options:
 * `protection`: Protect the specified process.
 * `-a / --add`: Add the process.
 * `-r / --remove`: Remove the process.
@@ -109,7 +109,7 @@ This command allows you to terminate a process.
 ```powershell
 shadow.exe process terminate --pid <pid>
 ```
-
+Options:
 * `terminate`: Terminate the specified process.
 * `pid`: The PID of the process you want to terminate.
 
@@ -129,7 +129,7 @@ This command allows you to list the processes that are currently protected or hi
 ```powershell
 shadow.exe process enumerate -l -t <value>
 ```
-
+Options:
 * `enumerate`: Terminate the specified process.
 * `-l / --list`: List the protected or hidden process.
 * `-t / --type`: Specify which type you want to list.
