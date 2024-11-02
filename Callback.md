@@ -1,9 +1,5 @@
-## Process
+## Remove Callback
 
-## Thread
+## Restore Callback
 
-## Load Image
-
-## CmRegisterCallbackEx 
-
-## ObRegisterCallbacks (PsProcessType / PsThreadType)
+## Enumerate Callback
