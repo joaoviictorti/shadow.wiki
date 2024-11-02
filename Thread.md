@@ -6,7 +6,7 @@ This command allows you to hide or reveal specific threads on the system.
 ```cmd
 shadow.exe thread [hide | unhide] --tid <tid>
 ```
-
+Options:
 * `hide`: Hide the specified thread.
 * `unhide`: Unhide the specified thread.
 * `tid`: The TID of the thread you want to hide or reveal.
@@ -27,7 +27,7 @@ This command allows you to add or remove thread protection.
 ```cmd
 shadow.exe thread protection --tid <tid> [--add | --remove]
 ```
-
+Options:
 * `protection`: Protect the specified thread.
 * `-a / --add`: Add the thread.
 * `-r / --remove`: Remove the thread.
@@ -49,7 +49,7 @@ This command allows you to list the thread that are currently protected or hidde
 ```cmd
 shadow.exe thread enumerate -l -t <value>
 ```
-
+Options:
 * `enumerate`: Terminate the specified thread.
 * `-l / --list`: List the protected or hidden thread.
 * `-t / --type`: Specify which type you want to list.
