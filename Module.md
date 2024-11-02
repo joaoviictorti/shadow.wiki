@@ -13,7 +13,7 @@ Example of use:
 shadow.exe module hide --pid 1234 --name C:\Windows\System32\KERNEL32.DLL
 ```
 
-This command will hide the module with the name `C:\Windows\System32\KERNEL32.DLL` in the process with PID 1234.
+This command will hide the module with the name `C:\Windows\System32\KERNEL32.DLL` in the process with PID `1234`.
 
 # Enumerate Module
 
