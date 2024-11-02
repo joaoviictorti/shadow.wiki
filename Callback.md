@@ -37,7 +37,7 @@ This command lists callbacks that have been previously removed.
 
 3. Remove a Callback:
 ```powershell
-shadow-rs.exe callback --remove 1234 --callback process
+shadow.exe callback --remove 1234 --callback process
 ```
 This command removes a process creation callback identified by `1234`.
 
