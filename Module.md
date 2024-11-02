@@ -3,13 +3,13 @@
 Description: This command allows you to hide a specific module in the system.
 ```powershell
 shadow.exe module hide --pid <pid> --name <name>
-```
+```powershell
 - `hide`: Hides the specified module.
 - `pid`: The process ID (PID) of the process where you want to hide the module.
 - `name`: The name of the module to hide, including the full path.
 
 Example of use:
-```
+```powershell
 shadow.exe module hide --pid 1234 --name C:\Windows\System32\KERNEL32.DLL
 ```
 
@@ -25,7 +25,7 @@ shadow.exe module enumerate --pid 1234
 - `pid`: The process ID (PID) of the process whose modules you want to list.
 
 Example of use:
-```
+```powershell
 shadow.exe module enumerate --pid 1234
 ```
 
