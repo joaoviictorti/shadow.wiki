@@ -18,8 +18,8 @@ Callback Types:
 - `thread`: Callback for thread creation notifications (`PsSetCreateThreadNotifyRoutine`).
 - `load-image`: Callback for image loading notifications (`PsSetLoadImageNotifyRoutine`).
 - `registry`: Callback for registry change notifications (`CmRegisterCallbackEx`).
-- `ob-process`: Callback for object processing related to processes (`PsThreadType`).
-- `ob-thread`: Callback for object processing related to threads (`PsProcessType`).
+- `ob-process`: Callback for object processing related to processes (`PsProcessType`).
+- `ob-thread`: Callback for object processing related to threads (`PsThreadType`).
 
 Example Usage:
 
