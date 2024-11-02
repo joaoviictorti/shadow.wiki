@@ -4,6 +4,7 @@ Description: This command allows you to hide a specific module in the system.
 ```powershell
 shadow.exe module hide --pid <pid> --name <name>
 ```
+Options:
 - `hide`: Hides the specified module.
 - `pid`: The process ID (PID) of the process where you want to hide the module.
 - `name`: The name of the module to hide, including the full path.
@@ -21,6 +22,7 @@ Description: This command allows you to list all modules in a specific process.
 ```powershell
 shadow.exe module enumerate --pid <pid>
 ```
+Options:
 - `enumerate`: Lists the modules in the specified process.
 - `pid`: The process ID (PID) of the process whose modules you want to list.
 
