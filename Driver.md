@@ -29,11 +29,3 @@ shadow.exe driver -l
 
 * `-l / --list`: Lists all loaded drivers.
 
-Example of use:
-
-```powershell
-shadow.exe driver -l
-```
-
-This command will display a list of all currently loaded drivers on the system.
-
