@@ -3,7 +3,7 @@
 Description:
 This command allows you to hide or reveal specific processes on the system.
 
-```cmd
+```powershell
 shadow.exe process [hide | unhide] --pid <pid>
 ```
 
@@ -13,7 +13,7 @@ shadow.exe process [hide | unhide] --pid <pid>
 
 Example of use:
 
-```cmd
+```powershell
 shadow.exe process hide --pid 1234
 ```
 
@@ -25,7 +25,7 @@ This command will hide the process with PID 1234.
 Description:
 This command allows you to raise the process to system.
 
-```cmd
+```powershell
 shadow.exe process elevate --pid <pid>
 ```
 
@@ -34,7 +34,7 @@ shadow.exe process elevate --pid <pid>
 
 Example of use:
 
-```cmd
+```powershell
 shadow.exe process elevate --pid 1234
 ```
 
@@ -45,7 +45,7 @@ This command will elevate the process with PID 1234.
 Description:
 This command allows you to protect / unprotect a process using Process Protection (PP) or Protected Process Light (PPL).
 
-```cmd
+```powershell
 shadow.exe process signature --pt <protection> --sg <signature> --pid <pid>
 ```
 
@@ -73,7 +73,7 @@ shadow.exe process signature --pt <protection> --sg <signature> --pid <pid>
 
 Example of use:
 
-```cmd
+```powershell
 shadow.exe process signature --pid 1234 --pt protected --sg win-tcb
 ```
 
@@ -84,7 +84,7 @@ This command changes the protection of the process with PID 1234.
 Description:
 This command allows you to add or remove process protection.
 
-```cmd
+```powershell
 shadow.exe process protection --pid <pid> [--add | --remove]
 ```
 
@@ -95,7 +95,7 @@ shadow.exe process protection --pid <pid> [--add | --remove]
 
 Example of use:
 
-```cmd
+```powershell
 shadow.exe process protection --pid 1234 --add
 ```
 
@@ -106,7 +106,7 @@ This command will protect the process with PID 1234.
 Description:
 This command allows you to terminate a process.
 
-```cmd
+```powershell
 shadow.exe process terminate --pid <pid>
 ```
 
@@ -115,7 +115,7 @@ shadow.exe process terminate --pid <pid>
 
 Example of use:
 
-```cmd
+```powershell
 shadow.exe process terminate --pid 1234
 ```
 
@@ -126,7 +126,7 @@ This command will terminate the process with PID 1234.
 Description:
 This command allows you to list the processes that are currently protected or hidden.
 
-```cmd
+```powershell
 shadow.exe process enumerate -l -t <value>
 ```
 
@@ -140,7 +140,7 @@ shadow.exe process enumerate -l -t <value>
 
 Example of use:
 
-```cmd
+```powershell
 shadow.exe process enumerate -l -t protection
 ```
 
