@@ -6,7 +6,7 @@ This command injects shellcode into a specific process.
 ```powershell
 shadow.exe injection shellcode --pid <pid> --path <path> -t [thread / apc]
 ```
-
+Options:
 * `-p / --pid`: The process ID (PID) of the target process.
 * `--path`: The path to the shellcode file.
 * `-t`: Specifies the injection type, either thread or apc.
@@ -29,7 +29,7 @@ This command injects a DLL into a specific process.
 ```powershell
 shadow.exe injection dll --pid <pid> --path <path> -t thread
 ```
-
+Options:
 * `--pid`: The process ID (PID) of the target process.
 * `--path`: The path to the DLL file to inject.
 * `-t`: Specifies the injection type (e.g., thread).
