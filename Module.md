@@ -19,7 +19,7 @@ This command will hide the module with the name `C:\Windows\System32\KERNEL32.DL
 
 Description: This command allows you to list all modules in a specific process.
 ```powershell
-shadow.exe module enumerate --pid 1234
+shadow.exe module enumerate --pid <pid>
 ```
 - `enumerate`: Lists the modules in the specified process.
 - `pid`: The process ID (PID) of the process whose modules you want to list.
