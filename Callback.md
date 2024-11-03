@@ -1,7 +1,7 @@
 Description: This command provides operations for managing various system callbacks.
 
 ```powershell
-shadow-rs.exe callback [OPTIONS] --callback <CALLBACK>
+shadow.exe callback [OPTIONS] --callback <CALLBACK>
 ```
 
 Options:
