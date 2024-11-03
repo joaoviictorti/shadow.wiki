@@ -43,7 +43,7 @@ This command removes a process creation callback identified by `1234`.
 
 4. Restore a Callback:
 ```powershell
-shadow.exe callback --restore 1234--callback load-image
+shadow.exe callback --restore 1234 --callback load-image
 ```
 This command restores a previously removed image loading callback identified by `1234`.
 
