@@ -17,7 +17,7 @@ PS C:\Users\victor> .\shadow.exe --help
 /____/_/ /_/\__,_/\__,_/\____/|__/|__/
 
 
-Usage: shadow.exe [OPTIONS] <COMMAND>
+Usage: shadow-rs.exe [OPTIONS] <COMMAND>
 
 Commands:
   process    Operations related to processes
